@@ -1,0 +1,42 @@
+{
+    "$schema": "https://cmake.org/cmake/help/latest/_downloads/3e2d73bff478d88a7de0de736ba5e361/schema.json",
+    "version": 10,
+    "cmakeMinimumRequired": {
+        "major": 4,
+        "minor": 2,
+        "patch": 3
+    },
+    "configurePresets": [
+        {
+            "name": "default",
+            "displayName": "default configuration",
+            "inherits": ["base"],
+            "generator": "Ninja Multi-Config",
+            "cacheVariables": {
+                "CMAKE_C_COMPILER": "clang",
+                "CMAKE_C_FLAGS_DEBUG": "-g3",
+                "CMAKE_LINKER_TYPE": "LLD",
+                "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "default",
+            "displayName": "default build",
+            "configurePreset": "default"
+        },
+        {
+            "name": "default-debug",
+            "displayName": "default debug build",
+            "inherits": ["default"],
+            "configuration": "Debug"
+        },
+        {
+            "name": "default-release",
+            "displayName": "default release build",
+            "inherits": ["default"],
+            "configuration": "Release"
+        }
+    ]
+}

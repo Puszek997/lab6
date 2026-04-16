@@ -1,0 +1,5 @@
+/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6.dir
+/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6s.dir
+/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6c.dir
+/home/puszek_997/dev/sop/lab6/build/CMakeFiles/edit_cache.dir
+/home/puszek_997/dev/sop/lab6/build/CMakeFiles/rebuild_cache.dir

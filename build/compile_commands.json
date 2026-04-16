@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Debug\\\" -g3 -std=c23 -Wall -Wshadow -Wno-unused-parameter -Wno-unused-const-variable -fsanitize=address,undefined -Wno-macro-redefined -fno-omit-frame-pointer -Werror -o CMakeFiles/lab6.dir/Debug/main.c.o -c /home/puszek_997/dev/sop/lab6/main.c",
+  "file": "/home/puszek_997/dev/sop/lab6/main.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6.dir/Debug/main.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Release\\\" -O3 -DNDEBUG -std=c23 -Wall -Wshadow -Wno-unused-parameter -Wno-unused-const-variable -fsanitize=address,undefined -Wno-macro-redefined -fno-omit-frame-pointer -Werror -o CMakeFiles/lab6.dir/Release/main.c.o -c /home/puszek_997/dev/sop/lab6/main.c",
+  "file": "/home/puszek_997/dev/sop/lab6/main.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6.dir/Release/main.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -O2 -g -DNDEBUG -std=c23 -Wall -Wshadow -Wno-unused-parameter -Wno-unused-const-variable -fsanitize=address,undefined -Wno-macro-redefined -fno-omit-frame-pointer -Werror -o CMakeFiles/lab6.dir/RelWithDebInfo/main.c.o -c /home/puszek_997/dev/sop/lab6/main.c",
+  "file": "/home/puszek_997/dev/sop/lab6/main.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6.dir/RelWithDebInfo/main.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Debug\\\" -g3 -std=c23 -Werror -o CMakeFiles/lab6s.dir/Debug/server.c.o -c /home/puszek_997/dev/sop/lab6/server.c",
+  "file": "/home/puszek_997/dev/sop/lab6/server.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6s.dir/Debug/server.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Release\\\" -O3 -DNDEBUG -std=c23 -Werror -o CMakeFiles/lab6s.dir/Release/server.c.o -c /home/puszek_997/dev/sop/lab6/server.c",
+  "file": "/home/puszek_997/dev/sop/lab6/server.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6s.dir/Release/server.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -O2 -g -DNDEBUG -std=c23 -Werror -o CMakeFiles/lab6s.dir/RelWithDebInfo/server.c.o -c /home/puszek_997/dev/sop/lab6/server.c",
+  "file": "/home/puszek_997/dev/sop/lab6/server.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6s.dir/RelWithDebInfo/server.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Debug\\\" -g3 -o CMakeFiles/lab6c.dir/Debug/client.c.o -c /home/puszek_997/dev/sop/lab6/client.c",
+  "file": "/home/puszek_997/dev/sop/lab6/client.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6c.dir/Debug/client.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"Release\\\" -O3 -DNDEBUG -o CMakeFiles/lab6c.dir/Release/client.c.o -c /home/puszek_997/dev/sop/lab6/client.c",
+  "file": "/home/puszek_997/dev/sop/lab6/client.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6c.dir/Release/client.c.o"
+},
+{
+  "directory": "/home/puszek_997/dev/sop/lab6/build",
+  "command": "/usr/sbin/clang -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -O2 -g -DNDEBUG -o CMakeFiles/lab6c.dir/RelWithDebInfo/client.c.o -c /home/puszek_997/dev/sop/lab6/client.c",
+  "file": "/home/puszek_997/dev/sop/lab6/client.c",
+  "output": "/home/puszek_997/dev/sop/lab6/build/CMakeFiles/lab6c.dir/RelWithDebInfo/client.c.o"
+}
+]
